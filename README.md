@@ -83,7 +83,7 @@ Detailed API documentation is available in [docs/API.md](docs/API.md).
 
 | Tool | Description |
 |------|-------------|
-| [list_folders](docs/API.md#list_folders) | List child folders of a path |
+| [browse_folders](docs/API.md#browse_folders) | Enumerate subfolders of a path |
 | [create_folder](docs/API.md#create_folder) | Create folder (recursively creates parents) |
 | [rename_folder](docs/API.md#rename_folder) | Rename a folder |
 | [delete_folder](docs/API.md#delete_folder) | Delete a folder |

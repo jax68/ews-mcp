@@ -12,9 +12,9 @@ All responses follow a standard format:
 
 ## Folder Tools
 
-### list_folders
+### browse_folders
 
-List child folders of a given folder path.
+Enumerate subfolders of a folder path. Never use this to find emails — use `search_messages` instead.
 
 **Parameters:**
 - `folder` (string, optional): Folder path (e.g., "inbox" or "Projects/2024"). Default: msgfolderroot

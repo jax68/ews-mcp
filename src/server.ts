@@ -73,8 +73,8 @@ export function createServer(config: Config): McpServer {
   // ─── Folder Tools ───────────────────────────────────────────────────
 
   server.tool(
-    'list_folders',
-    'List child folders of a given folder path. Use well-known aliases (inbox, sent_items, drafts, etc.) or a path like "Parent/Child". Default parent is msgfolderroot.',
+    'browse_folders',
+    'Enumerate subfolders of a folder path. Never use this to find emails — use search_messages instead. Use well-known aliases (inbox, sent_items, drafts) or a path like "Parent/Child". Default parent: msgfolderroot.',
     {
       folder: z.string().optional().describe('Folder path (e.g. "inbox" or "Projects/2024"). Default: msgfolderroot'),
       additional_fields: z.array(z.enum(FOLDER_ADDITIONAL_FIELDS)).default(FOLDER_DEFAULT_FIELDS).describe('Additional folder properties. Available: [name, child_count, total_count, unread_count, class, parent_id, rights]'),

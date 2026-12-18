@@ -29,12 +29,12 @@ COPY --from=builder /app/dist ./dist
 
 # Default environment (override with docker-compose or .env)
 ENV MCP_TRANSPORT=http
-ENV MCP_PORT=3000
+ENV MCP_PORT=3970
 
-EXPOSE 3000
+EXPOSE 3970
 
 # Health check
 HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
-  CMD wget --no-verbose --tries=1 --spider http://localhost:3000/health || exit 1
+  CMD wget --no-verbose --tries=1 --spider http://127.0.0.1:3970/health || exit 1
 
 CMD ["node", "dist/index.js"]

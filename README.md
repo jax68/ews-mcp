@@ -30,7 +30,7 @@ cp .env.example .env
 docker compose up -d
 ```
 
-The server will be available at `http://localhost:3000/mcp`.
+The server will be available at `http://localhost:3970/mcp`.
 
 ### Helper Scripts
 
@@ -72,7 +72,7 @@ MCP_TRANSPORT=http npm start
 | `EWS_AUTH_TYPE` | ❌ | `ntlm` | `basic` or `ntlm` |
 | `EWS_MAILBOX` | ❌ | — | Target mailbox email address (for delegated access) |
 | `MCP_TRANSPORT` | ❌ | `stdio` | `stdio` or `http` |
-| `MCP_PORT` | ❌ | `3000` | HTTP port (when transport=http) |
+| `MCP_PORT` | ❌ | `3970` | HTTP port on the host (when transport=http) |
 | `LOG_LEVEL` | ❌ | `info` | Log level: `error`, `info`, or `debug` |
 
 ## Available Tools
@@ -175,7 +175,7 @@ Add to `claude_desktop_config.json`:
 The server exposes Streamable HTTP endpoint:
 
 ```
-MCP Endpoint URL: http://host.docker.internal:3000/mcp
+MCP Endpoint URL: http://host.docker.internal:3970/mcp
 Authentication: None
 ```
 

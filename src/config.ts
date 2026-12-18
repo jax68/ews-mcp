@@ -24,6 +24,6 @@ export function loadConfig(): Config {
     ewsAuthType: (process.env.EWS_AUTH_TYPE as 'basic' | 'ntlm') || 'ntlm',
     ewsMailbox: process.env.EWS_MAILBOX,
     mcpTransport: (process.env.MCP_TRANSPORT as 'stdio' | 'http') || 'stdio',
-    mcpPort: parseInt(process.env.MCP_PORT || '3000', 10),
+    mcpPort: parseInt(process.env.MCP_PORT || '3970', 10),
   };
 }
